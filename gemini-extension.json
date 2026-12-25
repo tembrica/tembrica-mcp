@@ -1,0 +1,8 @@
+{
+  "name": "tembrica",
+  "version": "1.0.0",
+  "description": "Audio, video, image, PDF, speech and text tools of tembrica.com.",
+  "mcpServers": {
+    "tembrica": { "httpUrl": "https://tembrica.com/mcp" }
+  }
+}

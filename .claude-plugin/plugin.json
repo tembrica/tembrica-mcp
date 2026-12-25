@@ -1,0 +1,10 @@
+{
+  "name": "tembrica",
+  "version": "1.0.0",
+  "description": "Audio, video, image, PDF, speech and text tools of tembrica.com: convert, compress, separate, transcribe, translate and edit files over MCP or REST.",
+  "author": { "name": "Tembrica", "url": "https://tembrica.com", "email": "support@tembrica.com" },
+  "homepage": "https://tembrica.com/docs/api/agents",
+  "repository": "https://github.com/tembrica/tembrica-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "audio", "video", "image", "pdf", "speech", "transcription", "translation"]
+}
