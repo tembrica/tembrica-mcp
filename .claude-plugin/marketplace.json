@@ -1,6 +1,10 @@
 {
   "name": "tembrica",
-  "owner": { "name": "Tembrica", "email": "support@tembrica.com" },
+  "description": "Tools of tembrica.com for AI agents: audio, video, images, PDF, speech and text.",
+  "owner": {
+    "name": "Tembrica",
+    "email": "support@tembrica.com"
+  },
   "plugins": [
     {
       "name": "tembrica",

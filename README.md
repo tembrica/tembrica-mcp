@@ -90,3 +90,7 @@ curl 'https://tembrica.com/v1/ask?q=remove+background+noise+from+a+recording'
 ## Something does not work
 
 Please tell us: `POST https://tembrica.com/v1/feedback` with `{"message": "what happened"}`, no key needed, or [open an issue](https://github.com/tembrica/tembrica-mcp/issues). A person reads every report.
+
+## Terms and privacy
+
+[API terms](https://tembrica.com/docs/api/terms), [Privacy](https://tembrica.com/en/privacy). The files of this repository are under the [MIT license](LICENSE).
