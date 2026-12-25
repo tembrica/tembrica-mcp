@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tembrica",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Audio, video, image, PDF, speech and text tools of tembrica.com for AI agents: one MCP server, one REST API, one skill.",
   "author": { "name": "Tembrica", "url": "https://tembrica.com", "email": "support@tembrica.com" },
   "homepage": "https://tembrica.com/docs/api/agents",

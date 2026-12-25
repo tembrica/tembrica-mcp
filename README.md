@@ -47,7 +47,7 @@ gemini extensions install https://github.com/tembrica/tembrica-mcp
 
 **Cursor**: [install with one click](https://cursor.com/en/install-mcp?name=tembrica&config=eyJ1cmwiOiJodHRwczovL3RlbWJyaWNhLmNvbS9tY3AifQ%3D%3D). **VS Code**: [install with one click](https://vscode.dev/redirect/mcp/install?name=tembrica&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Ftembrica.com%2Fmcp%22%7D).
 
-**Windsurf, Cline, Zed and others**: copy [`mcp.json`](mcp.json) into the client's MCP settings.
+**Windsurf, Cline, Zed and others**: copy [`.mcp.json`](.mcp.json) into the client's MCP settings.
 
 **The skill alone**, for any agent that loads `SKILL.md`:
 
